@@ -1,0 +1,16 @@
+{
+  "network": "testnet",
+  "appId": "765017002",
+  "appAddress": "4UHBPFBTNRSF4UVYKC3PDYJ7VPGML7Q7X7NJPT2CX6U5M27CK7UGS5THZQ",
+  "escrowAddress": "V3RW2DEEOBKA7KMWMHP5MDSJMFNINEY4IC755WV6VN54JJJBPSNLWOSLAE",
+  "escrowProgramB64": "CzEQgQESQQA3MQcxABJBAC8xCEAAKjEBgZChDw5BACAxIDIDEkEAGDEJMgMSQQAQMRZAAAsyBIECEkEAA4EBQ4EAQw==",
+  "price": "9998000",
+  "denomination": "500",
+  "algod": {
+    "server": "https://testnet-api.algonode.cloud",
+    "port": 443,
+    "token": ""
+  },
+  "adminMnemonic": "focus history abstract street real degree stem frame rail become night blush demand edit manage piano slim improve keep hunt assault color eye able giggle",
+  "dispenserAddress": "XROY2SQPPIIZIJKCK4NLXOSCJYBPNJQEQB4YKFAMD5QCWHKEIW7OZTLGVE"
+}
